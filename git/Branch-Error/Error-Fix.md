@@ -1,0 +1,18 @@
+Git initializes a repository, but **no commits exist yet**.  
+Since there is no commit:
+
+- The `main` branch does not have a commit to point to
+- `HEAD` is not attached to any valid branch
+- Any operation involving branches will fail
+
+👉 This is why Git throws errors when trying to:
+- create a new branch
+- checkout `main` or `master`
+
+---
+
+## 🛠️ Solution
+
+You must create the **first commit** to initialize the branch properly.
+
+### Steps:
