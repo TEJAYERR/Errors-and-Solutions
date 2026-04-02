@@ -22,3 +22,13 @@ Since there is no commit:
 You must create the **first commit** to initialize the branch properly.
 
 ### Steps:
+
+After this:
+- `main` branch becomes valid
+- `HEAD -> main` is established
+- You can now create and switch branches
+
+## 📌 Key Takeaway
+
+- A **branch cannot exist without a commit**
+- Always make an **initial commit before working with branches**
