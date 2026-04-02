@@ -1,3 +1,9 @@
+## Explanation
+
+In Git, a branch is just a **pointer to a commit**.
+
+When you run:
+
 Git initializes a repository, but **no commits exist yet**.  
 Since there is no commit:
 
